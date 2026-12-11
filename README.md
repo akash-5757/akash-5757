@@ -21,14 +21,14 @@
 ### 🌐 Socials:
 
 <p align="left">
+  <a href="https://www.linkedin.com/in/akashg-ak/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/akash-5757" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:akash.cg05@gmail.com" target="_blank">
+  <a href="mailto:akash.c.g05@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/akash-5757?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </p>
 
@@ -51,11 +51,8 @@
   <img src="https://img.shields.io/badge/AGENTIC%20AI-0D1117?style=for-the-badge&logo=probot&logoColor=58A6FF" alt="Agentic AI" />
   <br/>
   <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/AZUREDEVOPS-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white" alt="Azure DevOps" />
   <img src="https://img.shields.io/badge/MYSQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MONGODB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/NODE.JS-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/NEXT-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/GITHUB%20PAGES-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" />
 </p>
 
@@ -75,8 +72,8 @@
 ### 📊 GitHub Activity & Stats:
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/akash-5757?label=Followers&style=for-the-badge&color=1F6FEB&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/akash-5757?label=Total%20Stars&style=for-the-badge&color=58A6FF&logo=github" alt="Stars" />
+  <img src="https://img.shields.io/github/followers/akash-5757?label=FOLLOWERS&style=for-the-badge&color=1F6FEB&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/akash-5757?label=TOTAL%20STARS&style=for-the-badge&color=58A6FF&logo=github" alt="Stars" />
   <img src="https://komarev.com/ghpvc/?username=akash-5757&label=PROFILE%20VIEWS&color=0D1117&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -98,12 +95,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akash-5757/akash-5757/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akash-5757/akash-5757/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/akash-5757/akash-5757/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/akash-5757/akash-5757/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
   </picture>
 </div>
 
 ---
 
 <div align="center">
-  <sub>Let's learn, build, and grow together • Coimbatore, India</sub>
+  <p>
+    <a href="https://www.linkedin.com/in/akashg-ak/" target="_blank"><b>LinkedIn</b></a> &bull;
+    <a href="mailto:akash.c.g05@gmail.com"><b>Email</b></a> &bull;
+    <a href="https://github.com/akash-5757" target="_blank"><b>GitHub</b></a>
+  </p>
+  <sub>Let's learn, build, and grow together &bull; Coimbatore, India</sub>
 </div>
