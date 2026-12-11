@@ -27,7 +27,7 @@
   <a href="https://github.com/akash-5757" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:akash.c.g05@gmail.com" target="_blank">
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akash.c.g05@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
@@ -96,7 +96,7 @@
 <div align="center">
   <p>
     <a href="https://www.linkedin.com/in/akashg-ak/" target="_blank"><b>LinkedIn</b></a> &bull;
-    <a href="mailto:akash.c.g05@gmail.com"><b>Email</b></a> &bull;
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akash.c.g05@gmail.com" target="_blank"><b>Email</b></a> &bull;
     <a href="https://github.com/akash-5757" target="_blank"><b>GitHub</b></a>
   </p>
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6A3093,100:4B6CB7&amp;height=120&amp;section=footer" width="100%" alt="Bottom Wave" />
