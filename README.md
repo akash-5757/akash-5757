@@ -1,6 +1,6 @@
-<!-- TOP WAVING BANNER (Fixed XML entity encoding) -->
+<!-- TOP WAVING BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B6CB7,100:6A3093&height=220&section=header&text=Akash%20G&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=ECE+Engineer+%E2%9C%A7+AI%2FML%2C+Generative+AI+%26+LLMs&descAlignY=63&descSize=17&descColor=F3E8FF" width="100%" alt="Akash G Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4B6CB7,100:6A3093&amp;height=220&amp;section=header&amp;text=Akash%20G&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;desc=ECE+Engineer+%E2%9C%A7+AI%2FML%2C+GenAI+and+LLMs&amp;descAlignY=63&amp;descSize=17&amp;descColor=F3E8FF" width="100%" alt="Akash G Banner" />
 </div>
 
 <p align="center">
@@ -99,5 +99,5 @@
     <a href="mailto:akash.c.g05@gmail.com"><b>Email</b></a> &bull;
     <a href="https://github.com/akash-5757" target="_blank"><b>GitHub</b></a>
   </p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A3093,100:4B6CB7&height=120&section=footer" width="100%" alt="Bottom Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6A3093,100:4B6CB7&amp;height=120&amp;section=footer" width="100%" alt="Bottom Wave" />
 </div>
