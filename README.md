@@ -1,13 +1,10 @@
-<!-- HEADER BANNER -->
+<!-- CLEAN RELIABLE HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Akash%20G&fontSize=44&fontColor=F0F6FC&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Generative%20AI%20%26%20LLM%20Systems%20Builder&descAlignY=60&descSize=16&descColor=8B949E" width="100%" />
-</div>
-
-<!-- TYPING EFFECT -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI%2FML+%26+Generative+AI+Enthusiast;Exploring+Large+Language+Models+%26+Agentic+AI;Electronics+%26+Communication+Engineering+Undergrad;Open+to+AI%2FML+%26+GenAI+Engineering+Opportunities" alt="Typing SVG" />
-  </a>
+  <h1>Hi 👋, I'm Akash G</h1>
+  <h3>AI/ML Engineer &bull; Generative AI &amp; LLM Systems Builder</h3>
+  <p>
+    <img src="https://img.shields.io/badge/Focus-Machine%20Learning%20%7C%20Deep%20Learning%20%7C%20LLMs%20%7C%20Agentic%20AI-1F6FEB?style=for-the-badge" alt="Focus" />
+  </p>
 </div>
 
 ---
@@ -41,32 +38,47 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <br/>
   <img src="https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/GENERATIVE%20AI%20%26%20LLMS-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI & LLMs" />
+  <img src="https://img.shields.io/badge/AGENTIC%20AI-0D1117?style=for-the-badge&logo=probot&logoColor=58A6FF" alt="Agentic AI" />
+  <br/>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/AZUREDEVOPS-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/MYSQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MONGODB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/NODE.JS-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NEXT-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/GITHUB%20PAGES-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages" />
 </p>
 
 ---
 
-### 🚀 Featured Projects:
+### 🚀 Featured AI / ML & GenAI Projects:
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| **[Forest Fire Prediction](https://github.com/akash-5757/Forestfire-prediction)** | ML-based forest-fire risk prediction and environmental data analysis | `Python` `Jupyter` `Scikit-Learn` |
-| **[Danger Meter](https://github.com/akash-5757/dangermeter-1)** | Browser-based safety monitoring and risk visualization | `HTML` `Web` |
-| **[LectureVoice.ai](https://github.com/akash-5757/Lecturevoice.ai)** | Speech-to-text transcription for lecture content | `Python` `Speech AI` |
-| **[Daily Creative Agent](https://github.com/akash-5757/daily-creative-agent)** | Always-on agent generating daily themed creative content | `HTML` `Automation` |
+| Project | Domain | Tech Stack | Summary |
+| :--- | :--- | :--- | :--- |
+| **[Forest Fire Prediction](https://github.com/akash-5757/Forestfire-prediction)** | `Machine Learning` | `Python` `Jupyter` `Scikit-Learn` | Predictive modeling on environmental data for forest-fire risk analysis and evaluation. |
+| **[Danger Meter](https://github.com/akash-5757/dangermeter-1)** | `Safety Monitoring` | `HTML` `Web` | Browser-based danger assessment interface for risk visualization and safety monitoring. |
+| **[LectureVoice.ai](https://github.com/akash-5757/Lecturevoice.ai)** | `Speech AI & NLP` | `Python` `Speech-to-Text` | Lecture transcription application that converts spoken content into readable, searchable text. |
+| **[Daily Creative Agent](https://github.com/akash-5757/daily-creative-agent)** | `Agentic AI` | `HTML` `Automation` | Always-on agent that generates daily themed creative content through automated workflows. |
 
 ---
 
-### 📊 GitHub Stats:
+### 📊 GitHub Activity & Stats:
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/akash-5757?label=Followers&style=for-the-badge&color=1F6FEB&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/akash-5757?label=Total%20Stars&style=for-the-badge&color=58A6FF&logo=github" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=akash-5757&label=PROFILE%20VIEWS&color=0D1117&style=for-the-badge" alt="Profile Views" />
+</p>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=akash-5757&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=F0F6FC&text_color=8B949E&icon_color=58A6FF&hide_rank=true" />
