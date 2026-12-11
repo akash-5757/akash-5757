@@ -1,11 +1,20 @@
-<!-- CLEAN RELIABLE HEADER -->
+<!-- TOP WAVING BANNER -->
 <div align="center">
-  <h1>Hi 👋, I'm Akash G</h1>
-  <h3>AI/ML Engineer &bull; Generative AI &amp; LLM Systems Builder</h3>
-  <p>
-    <img src="https://img.shields.io/badge/Focus-Machine%20Learning%20%7C%20Deep%20Learning%20%7C%20LLMs%20%7C%20Agentic%20AI-1F6FEB?style=for-the-badge" alt="Focus" />
-  </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B6CB7,100:6A3093&height=220&section=header&text=Akash%20G&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=ECE%20Engineer%20%E2%9C%A7%20AI%2FML%2C%20Generative%20AI%20%26%20LLMs&descAlignY=63&descSize=17&descColor=F3E8FF" width="100%" alt="Akash G Banner" />
 </div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akashg-ak/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-5C6BC0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:akash.c.g05@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/EMAIL-7E3F6D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/akash-5757" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-4A559D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/COIMBATORE%2C%20TAMIL%20NADU-7C69C8?style=for-the-badge&logo=google-maps&logoColor=white" alt="Coimbatore, Tamil Nadu" />
+</p>
 
 ---
 
@@ -69,23 +78,16 @@
 
 ---
 
-### 📊 GitHub Activity & Stats:
+### 📊 GitHub Analytics:
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/akash-5757?label=FOLLOWERS&style=for-the-badge&color=1F6FEB&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/akash-5757?label=TOTAL%20STARS&style=for-the-badge&color=58A6FF&logo=github" alt="Stars" />
-  <img src="https://komarev.com/ghpvc/?username=akash-5757&label=PROFILE%20VIEWS&color=0D1117&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/akash-5757?label=FOLLOWERS&style=for-the-badge&color=5C6BC0&logo=github" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=akash-5757&label=PROFILE%20VIEWS&color=4A559D&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akash-5757&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=F0F6FC&text_color=8B949E&icon_color=58A6FF&hide_rank=true" />
-  &nbsp;&nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash-5757&layout=compact&bg_color=0D1117&border_color=30363D&title_color=F0F6FC&text_color=8B949E&langs_count=5" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akash-5757&bg_color=0D1117&color=8B949E&line=58A6FF&point=F0F6FC&area=true&area_color=1F6FEB&hide_border=true" width="98%" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=akash-5757&theme=tokyonight&hide_border=true" alt="Total Contributions, Current Streak, and Longest Streak" />
+</p>
 
 ---
 
@@ -99,13 +101,12 @@
   </picture>
 </div>
 
----
-
+<!-- BOTTOM WAVING BANNER -->
 <div align="center">
   <p>
     <a href="https://www.linkedin.com/in/akashg-ak/" target="_blank"><b>LinkedIn</b></a> &bull;
     <a href="mailto:akash.c.g05@gmail.com"><b>Email</b></a> &bull;
     <a href="https://github.com/akash-5757" target="_blank"><b>GitHub</b></a>
   </p>
-  <sub>Let's learn, build, and grow together &bull; Coimbatore, India</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A3093,100:4B6CB7&height=120&section=footer" width="100%" alt="Bottom Wave" />
 </div>
