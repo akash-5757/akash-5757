@@ -1,18 +1,9 @@
-<!-- TOP WAVING BANNER -->
+<!-- TOP WAVING BANNER (Fixed XML entity encoding) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B6CB7,100:6A3093&height=220&section=header&text=Akash%20G&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=ECE%20Engineer%20%E2%9C%A7%20AI%2FML%2C%20Generative%20AI%20%26%20LLMs&descAlignY=63&descSize=17&descColor=F3E8FF" width="100%" alt="Akash G Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B6CB7,100:6A3093&height=220&section=header&text=Akash%20G&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=ECE+Engineer+%E2%9C%A7+AI%2FML%2C+Generative+AI+%26+LLMs&descAlignY=63&descSize=17&descColor=F3E8FF" width="100%" alt="Akash G Banner" />
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/akashg-ak/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-5C6BC0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:akash.c.g05@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/EMAIL-7E3F6D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/akash-5757" target="_blank">
-    <img src="https://img.shields.io/badge/GITHUB-4A559D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <img src="https://img.shields.io/badge/COIMBATORE%2C%20TAMIL%20NADU-7C69C8?style=for-the-badge&logo=google-maps&logoColor=white" alt="Coimbatore, Tamil Nadu" />
 </p>
 
